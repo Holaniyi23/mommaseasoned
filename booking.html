@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Catering &amp; Contact | Momma Seasoned — Request on WhatsApp</title>
+  <meta name="description" content="Book Momma Seasoned homemade catering. Fill in your event details and send your catering request instantly via WhatsApp to Melisa Gister at (262) 880-1470.">
+  <meta name="keywords" content="Momma Seasoned Catering, Homemade Food Catering, Event Catering, Birthday Catering, Church Event Catering, Corporate Lunch Catering, Custom Catering Services">
+  <meta name="author" content="Momma Seasoned">
+  <meta name="theme-color" content="#741719">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Book Catering | Momma Seasoned">
+  <meta property="og:description" content="Tell us about your event and send your catering request on WhatsApp — prefilled with all your details. Great food, made fresh, served with love.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1200&q=80">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Book Catering | Momma Seasoned">
+  <meta name="twitter:description" content="Send your catering request via WhatsApp in under a minute.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Oswald:wght@500;600&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <p class="breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Book Now</p>
+        <h1>Book Your <span class="script-accent">Catering</span></h1>
+        <p>Tell us about your event below — your details are packaged into one ready-to-send WhatsApp message. We bring the flavor, you bring the people!</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container booking-layout">
+        <!-- ============ BOOKING FORM ============ -->
+        <div class="form-card reveal">
+          <p class="eyebrow">Catering Request</p>
+          <h2>Event Details</h2>
+          <p class="form-intro">Fields marked <span style="color:var(--red);font-weight:700">*</span> are required. When you submit, WhatsApp opens with everything prefilled — just press <strong>Send</strong>.</p>
+
+          <form id="booking-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="booking-name">Full Name <span class="required">*</span></label>
+                <input type="text" id="booking-name" name="name" autocomplete="name" placeholder="Your full name" required>
+                <span class="field-error" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="booking-phone">Phone Number <span class="required">*</span></label>
+                <input type="tel" id="booking-phone" name="phone" autocomplete="tel" placeholder="(___) ___-____" required>
+                <span class="field-error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="booking-email">Email Address <span style="color:var(--muted);text-transform:none;letter-spacing:0">(optional)</span></label>
+              <input type="email" id="booking-email" name="email" autocomplete="email" placeholder="you@example.com">
+              <span class="field-error" role="alert"></span>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="booking-event-type">Event Type</label>
+                <select id="booking-event-type" name="eventType">
+                  <option value="">Select your event type…</option>
+                </select>
+                <span class="field-error" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="booking-date">Event Date <span class="required">*</span></label>
+                <input type="date" id="booking-date" name="eventDate" required>
+                <span class="field-error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="booking-guests">Estimated Number of Guests</label>
+              <input type="number" id="booking-guests" name="guests" min="1" max="10000" step="1" inputmode="numeric" placeholder="e.g. 40">
+              <span class="field-hint">A rough headcount is perfect — we can fine-tune later.</span>
+            </div>
+
+            <fieldset class="checkbox-group" aria-describedby="services-hint">
+              <legend>Catering Services Needed</legend>
+              <label class="checkbox-option"><input type="checkbox" name="booking-services" value="Full-service catering (food preparation, setup &amp; serving)"> Full-service catering</label>
+              <label class="checkbox-option"><input type="checkbox" name="booking-services" value="Tray drop-off / pickup"> Tray drop-off / pickup</label>
+              <label class="checkbox-option"><input type="checkbox" name="booking-services" value="Setup &amp; serving help"> Setup &amp; serving help</label>
+              <label class="checkbox-option"><input type="checkbox" name="booking-services" value="Not sure yet — please advise"> Not sure yet — please advise me</label>
+            </fieldset>
+            <span class="field-hint" id="services-hint" style="margin:-12px 0 18px">Choose any that apply — or leave blank and we will talk it through.</span>
+
+            <div class="field">
+              <label for="booking-menu">Preferred Menu / Food Selection</label>
+              <input type="text" id="booking-menu" name="menu" list="menu-suggestions" placeholder="e.g. Smothered Sausage, Mac &amp; Cheese, Collard Greens, Peach Cobbler">
+              <datalist id="menu-suggestions"></datalist>
+              <span class="field-hint">Pick from our featured dishes or describe your dream menu.</span>
+            </div>
+
+            <div class="field">
+              <label for="booking-notes">Additional Information / Special Requests</label>
+              <textarea id="booking-notes" name="notes" placeholder="Venue details, timing, dietary needs, questions — anything that helps us plan a perfect spread…"></textarea>
+            </div>
+
+            <div class="wa-preview" aria-live="polite">
+              <h3><span class="icon" data-icon="whatsapp"></span> Your WhatsApp Message Preview</h3>
+              <pre id="wa-preview-text"></pre>
+            </div>
+
+            <button class="btn btn-whatsapp btn-lg" type="submit" style="width:100%;margin-top:24px">
+              <span class="icon" data-icon="whatsapp"></span> Send Catering Request via WhatsApp
+            </button>
+
+            <div class="form-note">
+              <span class="icon" data-icon="heart"></span>
+              <p style="margin:0">Submitting opens WhatsApp with your request ready to send to <strong>(262) 880-1470</strong>. This sends an <em>inquiry</em> — Momma Seasoned confirms availability and your booking personally. Nothing is booked automatically.</p>
+            </div>
+          </form>
+        </div>
+
+        <!-- ============ SIDE COLUMN ============ -->
+        <div class="booking-side">
+          <aside class="contact-card reveal" aria-label="Contact Momma Seasoned">
+            <h3>Momma Seasoned</h3>
+            <p class="contact-person">Melisa Gister</p>
+            <a class="contact-row" href="tel:+12628801470">
+              <span class="icon" data-icon="phone"></span>
+              <span>(262) 880-1470<small>Tap to call</small></span>
+            </a>
+            <a class="contact-row" data-wa-generic target="_blank" rel="noopener" href="https://wa.me/12628801470?text=Hello%20Momma%20Seasoned!%20I%20would%20love%20to%20make%20a%20catering%20inquiry.%20Thank%20you!">
+              <span class="icon" data-icon="whatsapp"></span>
+              <span>Chat on WhatsApp<small>Fastest way to book &amp; ask questions</small></span>
+            </a>
+            <a class="btn btn-whatsapp" data-wa-generic target="_blank" rel="noopener" href="https://wa.me/12628801470?text=Hello%20Momma%20Seasoned!%20I%20would%20love%20to%20make%20a%20catering%20inquiry.%20Please%20let%20me%20know%20your%20availability%20and%20options.%20Thank%20you!">
+              <span class="icon" data-icon="whatsapp"></span> Start WhatsApp Chat
+            </a>
+            <div class="contact-socials" id="contact-socials" aria-label="Social media links"></div>
+            <p style="margin:14px 0 0;font-size:0.9rem;color:rgba(255,240,216,0.78)">Follow along for fresh food photos and updates:<br>@MelissaGister · @Mommasasoned2.0 · @Mommasasoned.2.0 · @Mommasasoned</p>
+          </aside>
+
+          <aside class="side-note reveal" style="--d:100ms" aria-label="How booking works">
+            <h3>How Booking Works</h3>
+            <ol>
+              <li><strong>Fill the form</strong> with your event details.</li>
+              <li><strong>Press Send</strong> — WhatsApp opens with your request prefilled to (262) 880-1470.</li>
+              <li><strong>We confirm personally</strong> — availability, menu ideas and next steps, right in the chat.</li>
+            </ol>
+          </aside>
+
+          <aside class="side-note reveal" style="--d:180ms">
+            <h3>Prefer to Talk?</h3>
+            <p style="margin:0;color:var(--muted)">Call Melisa at <a href="tel:+12628801470" style="font-weight:700">(262) 880-1470</a>. We happily cater intimate gatherings and big celebrations — custom menus welcome.</p>
+          </aside>
+        </div>
+      </div>
+
+      <!-- ============ GENERAL INQUIRY ============ -->
+      <div class="container" style="margin-top:56px">
+        <div class="split" style="align-items:start">
+          <div class="split-copy reveal">
+            <p class="eyebrow">General Inquiry</p>
+            <h2>Just a Question? <span class="script-accent">Ask Away</span></h2>
+            <p>Not ready to book yet? No problem at all. Send a quick question about menus, occasions or availability.</p>
+            <p><strong>How this form works:</strong> this page is not connected to an email service, so your message opens in WhatsApp with everything prefilled — press <strong>Send</strong> there and we will reply in the chat. We will never pretend an email was sent when it was not.</p>
+            <p class="signature">Flavor that keeps them coming back.<small>— Momma Seasoned</small></p>
+          </div>
+          <div class="form-card reveal" style="--d:100ms">
+            <h2>Send an Inquiry</h2>
+            <p class="form-intro">Delivered via WhatsApp to (262) 880-1470.</p>
+            <form id="inquiry-form" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="inquiry-name">Name <span class="required">*</span></label>
+                  <input type="text" id="inquiry-name" autocomplete="name" placeholder="Your name" required>
+                  <span class="field-error" role="alert"></span>
+                </div>
+                <div class="field">
+                  <label for="inquiry-email">Email</label>
+                  <input type="email" id="inquiry-email" autocomplete="email" placeholder="you@example.com">
+                  <span class="field-error" role="alert"></span>
+                </div>
+              </div>
+              <div class="field">
+                <label for="inquiry-subject">Subject</label>
+                <input type="text" id="inquiry-subject" placeholder="e.g. Question about wedding catering">
+              </div>
+              <div class="field">
+                <label for="inquiry-message">Message <span class="required">*</span></label>
+                <textarea id="inquiry-message" placeholder="Hi Momma Seasoned! I would like to know…" required></textarea>
+                <span class="field-error" role="alert"></span>
+              </div>
+              <button class="btn btn-whatsapp btn-lg" type="submit" style="width:100%">
+                <span class="icon" data-icon="whatsapp"></span> Send Inquiry via WhatsApp
+              </button>
+              <div class="form-status" id="inquiry-status" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="assets/js/main.js"></script>
+  <script type="module" src="assets/js/booking.js"></script>
+  <script type="module" src="assets/js/page-init.js"></script>
+</body>
+</html>

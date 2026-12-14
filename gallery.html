@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Momma Seasoned Catering — Homemade Food Photography</title>
+  <meta name="description" content="Browse the Momma Seasoned gallery: homemade dishes, catering trays and event presentations. Smothered Sausage, Mac &amp; Cheese, Collard Greens, Peach Cobbler and more.">
+  <meta name="keywords" content="Momma Seasoned Catering, Homemade Food Catering, Event Catering, Family Event Catering, Custom Catering Services">
+  <meta name="author" content="Momma Seasoned">
+  <meta name="theme-color" content="#741719">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gallery | Momma Seasoned Catering">
+  <meta property="og:description" content="A feast for the eyes — homemade dishes and catering presentations from Momma Seasoned. Click any photo to view it full screen.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1608897013039-887f21d8c804?auto=format&fit=crop&w=1200&q=80">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gallery | Momma Seasoned Catering">
+  <meta name="twitter:description" content="Homemade dishes and catering presentations. Want this at your next event? Book now.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Oswald:wght@500;600&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <p class="breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Gallery</p>
+        <h1>Feast Your <span class="script-accent">Eyes</span></h1>
+        <p>Prepared meals, catering trays and the kind of presentations that make a table unforgettable. Click any photo to view it up close.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="form-note reveal" style="margin:0 0 30px;max-width:820px">
+          <span class="icon" data-icon="sparkle"></span>
+          <p style="margin:0"><strong>A quick, honest note:</strong> the photos below are presentation images that reflect the style of Momma Seasoned food. Real photos from our events will be added here as they are captured — no stock photo is being passed off as a customer event.</p>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid"></div>
+        <noscript><p style="text-align:center;color:var(--muted)">Enable JavaScript to browse the gallery.</p></noscript>
+
+        <div class="cta-band reveal" style="margin-top:44px">
+          <h2>Want Momma Seasoned at Your Next Event? <span class="script-accent">Book Now!</span></h2>
+          <p>Flavor that keeps them coming back — now imagine it on your table.</p>
+          <div class="btn-row">
+            <a class="btn btn-gold btn-lg" href="booking.html">Book Your Catering</a>
+            <a class="btn btn-whatsapp btn-lg" data-wa-generic target="_blank" rel="noopener" href="https://wa.me/12628801470?text=Hello%20Momma%20Seasoned!%20I%20saw%20your%20gallery%20and%20would%20love%20to%20book%20catering%20for%20my%20event.%20Thank%20you!"><span class="icon" data-icon="whatsapp"></span> Book on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="lightbox-btn" type="button" data-close aria-label="Close photo viewer"></button>
+    <button class="lightbox-btn" type="button" data-prev aria-label="Previous photo"></button>
+    <img class="lightbox-img" src="" alt="">
+    <button class="lightbox-btn" type="button" data-next aria-label="Next photo"></button>
+    <p class="lightbox-caption"></p>
+    <p class="lightbox-counter"></p>
+  </div>
+
+  <script type="module" src="assets/js/main.js"></script>
+  <script type="module" src="assets/js/gallery.js"></script>
+  <script type="module" src="assets/js/page-init.js"></script>
+</body>
+</html>

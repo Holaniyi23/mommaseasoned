@@ -1,0 +1,14 @@
+{
+  "name": "momma-seasoned",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Momma Seasoned — Homemade catering website. Great Food. Made Fresh. Served with Love.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
