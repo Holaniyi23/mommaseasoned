@@ -12,10 +12,12 @@ const $ = (s, root = document) => root.querySelector(s);
 const eventSelect = $('#booking-event-type');
 if (eventSelect) {
   const opts = [...SERVICES.map((s) => s.name), 'Other Special Occasion'];
+  const preset = new URLSearchParams(window.location.search).get('event');
   eventSelect.innerHTML =
     '<option value="">Select your event type…</option>' +
-    opts.map((o) => `<option value="${o}">${o}</option>`).join('');
-  const preset = new URLSearchParams(window.location.search).get('event');
+    opts
+      .map((o) => `<option value="${o}"${o === preset ? ' selected' : ''}>${o}</option>`)
+      .join('');
   if (preset && opts.includes(preset)) eventSelect.value = preset;
 }
 

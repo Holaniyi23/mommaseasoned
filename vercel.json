@@ -1,0 +1,11 @@
+{
+  "rewrites": [
+    { "source": "/about", "destination": "/about.html" },
+    { "source": "/services", "destination": "/services.html" },
+    { "source": "/gallery", "destination": "/gallery.html" },
+    { "source": "/booking", "destination": "/booking.html" },
+    { "source": "/contact", "destination": "/booking.html" },
+    { "source": "/menu", "destination": "/services.html" },
+    { "source": "/", "destination": "/index.html" }
+  ]
+}

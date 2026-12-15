@@ -37,6 +37,11 @@
 
 html { scroll-behavior: smooth; }
 
+/* The `hidden` attribute must always win over component display styles
+   (e.g. .mobile-nav flex, .icon inline-flex) — otherwise the mobile
+   menu panel renders permanently inside the sticky header. */
+[hidden] { display: none !important; }
+
 body {
   margin: 0;
   font-family: var(--font-body);
@@ -305,6 +310,15 @@ h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.15; margin: 0;
   padding: 10px 20px 22px;
   background: var(--cream-light);
   border-top: 1px solid var(--line);
+  /* Drawer scrolls within the viewport instead of stretching over the page */
+  max-height: calc(100dvh - var(--header-h));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+/* The mobile drawer can never appear at desktop widths */
+@media (min-width: 921px) {
+  .mobile-nav { display: none !important; }
 }
 .mobile-link {
   font-family: var(--font-display);

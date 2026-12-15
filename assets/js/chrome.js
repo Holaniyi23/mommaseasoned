@@ -91,9 +91,19 @@ export function mountHeader() {
     a.addEventListener('click', () => {
       panel.hidden = true;
       btn.setAttribute('aria-expanded', 'false');
+      btn.setAttribute('aria-label', 'Open menu');
+      btn.querySelector('[data-icon-open]').hidden = false;
+      btn.querySelector('[data-icon-close]').hidden = true;
       document.body.classList.remove('nav-open');
     }),
   );
+  /* Escape closes the drawer; resizing to desktop width resets it closed */
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !panel.hidden) btn.click();
+  });
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 920 && !panel.hidden) btn.click();
+  });
 }
 
 function socialLinksHTML(extraClass = '') {
